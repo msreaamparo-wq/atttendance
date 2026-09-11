@@ -1,6 +1,5 @@
-# \# 📱 TRACE – SSG Attendance System
+📱 TRACE – SSG Attendance System
 
-# 
 
 # <p align="center">
 
