@@ -1,355 +1,50 @@
-📱 TRACE – SSG Attendance System
-
-
-# <p align="center">
-
-# &#x20; <strong>A Smart and Efficient Attendance Management System for Student Organizations</strong>
-
-# </p>
-
-# 
-
-# <p align="center">
-
-# &#x20; TRACE is a Flutter-based mobile application designed to simplify attendance tracking, event management, and student monitoring for school organizations.
-
-# </p>
-
-# 
-
-# \---
-
-# 
-
-# \## 📌 About TRACE
-
-# 
-
-# \*\*TRACE (SSG Attendance System)\*\* is a mobile attendance management application developed to provide a faster, more organized, and reliable way of recording student attendance during school events and activities.
-
-# 
-
-# The system helps \*\*SSG officers and administrators\*\* manage events, record student attendance, scan QR codes, and monitor attendance data through a modern and user-friendly interface.
-
-# 
-
-# TRACE aims to reduce manual attendance recording, minimize errors, improve data organization, and make attendance management more efficient.
-
-# 
-
-# \---
-
-# 
-
-# \## ✨ Features
-
-# 
-
-# \### 👤 User Management
-
-# 
-
-# \* Secure user authentication
-
-# \* User profile management
-
-# \* Role-based access
-
-# 
-
-# \### 📅 Event Management
-
-# 
-
-# \* Create and manage events
-
-# \* View upcoming and completed events
-
-# \* Event information and details
-
-# 
-
-# \### 📷 QR Attendance Scanning
-
-# 
-
-# \* Scan student QR codes
-
-# \* Fast attendance recording
-
-# \* Manual student ID entry as an alternative
-
-# 
-
-# \### 📊 Attendance Management
-
-# 
-
-# \* View student attendance
-
-# \* Track attendance per event
-
-# \* Organized attendance records
-
-# 
-
-# \### 📱 Offline-Friendly Design
-
-# 
-
-# \* Designed to support attendance recording even with limited connectivity
-
-# \* Data synchronization with the backend
-
-# 
-
-# \---
-
-# 
-
-# \## 🛠️ Technologies
-
-# 
-
-# | Technology              | Purpose                        |
-
-# | ----------------------- | ------------------------------ |
-
-# | Flutter                 | Mobile application development |
-
-# | Dart                    | Programming language           |
-
-# | Firebase Authentication | User authentication            |
-
-# | Cloud Firestore         | Database                       |
-
-# | Firebase Storage        | File and image storage         |
-
-# | Mobile Scanner          | QR code scanning               |
-
-# | Hive                    | Local/offline storage          |
-
-# 
-
-# \---
-
-# 
-
-# \## 🎨 User Interface
-
-# 
-
-# TRACE uses a modern school-organization-inspired design with a \*\*dark navy and gold color palette\*\*, providing a clean and professional interface for SSG officers and administrators.
-
-# 
-
-# \### Main Screens
-
-# 
-
-# \* 🏠 Dashboard
-
-# \* 📅 Events
-
-# \* 📷 Attendance Scanner
-
-# \* 👥 Students
-
-# \* 👤 Profile
-
-# 
-
-# > Screenshots of the application can be added here to showcase the actual user interface.
-
-# 
-
-# \---
-
-# 
-
-# \## 🚀 Getting Started
-
-# 
-
-# \### Prerequisites
-
-# 
-
-# Make sure you have the following installed:
-
-# 
-
-# \* Flutter SDK
-
-# \* Dart SDK
-
-# \* Android Studio
-
-# \* Android SDK
-
-# \* Firebase project
-
-# 
-
-# \### Installation
-
-# 
-
-# Clone the repository:
-
-# 
-
-# ```bash
-
-# git clone https://github.com/msreaamparo-wq/atttendance.git
-
-# ```
-
-# 
-
-# Open the project:
-
-# 
-
-# ```bash
-
-# cd atttendance
-
-# ```
-
-# 
-
-# Install dependencies:
-
-# 
-
-# ```bash
-
-# flutter pub get
-
-# ```
-
-# 
-
-# Run the application:
-
-# 
-
-# ```bash
-
-# flutter run
-
-# ```
-
-# 
-
-# \---
-
-# 
-
-# \## 📂 Project Structure
-
-# 
-
-# ```text
-
-# lib/
-
-# ├── models/
-
-# ├── screens/
-
-# ├── services/
-
-# ├── providers/
-
-# ├── widgets/
-
-# └── main.dart
-
-# 
-
-# assets/
-
-# ├── images/
-
-# └── icon/
-
-# ```
-
-# 
-
-# \---
-
-# 
-
-# \## 👥 Development Team
-
-# 
-
-# \*\*TRACE – SSG Attendance System\*\*
-
-# 
-
-# Developed as part of a BSCS project.
-
-# 
-
-# \### Developers
-
-# 
-
-# \* \*\*Rea Amparo\*\* – Team Leader / Programmer
-
-# \* Development Team – SSG Attendance System
-
-# 
-
-# \---
-
-# 
-
-# \## 🎯 Project Goal
-
-# 
-
-# TRACE aims to provide student organizations with a digital attendance management solution that is:
-
-# 
-
-# \* ✅ Fast
-
-# \* ✅ Organized
-
-# \* ✅ Reliable
-
-# \* ✅ User-friendly
-
-# \* ✅ Efficient
-
-# 
-
-# \---
-
-# 
-
-# \## 📄 License
-
-# 
-
-# This project is developed for academic and educational purposes.
-
-# 
-
-# \---
-
-# 
-
-# <p align="center">
-
-# &#x20; Made with ❤️ using Flutter
-
-# </p>
-
-
+# TRACE – SSG Attendance System
+
+This repository contains the Flutter source for TRACE, a student-organization attendance app with event management, QR scanning, and attendance records.
+
+<div align="center">
+
+![Flutter](https://img.shields.io/badge/Flutter-Mobile%20App-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase&logoColor=black)
+
+</div>
+
+## Features
+
+- Role-based user access
+- Event creation and management
+- QR attendance scanning
+- Attendance dashboards and records
+- Location verification
+- Local storage and data synchronization
+- PDF and spreadsheet-related utilities
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Language and framework | Dart, Flutter |
+| Backend | Firebase Core, Firebase Authentication, Cloud Firestore, Firebase Storage |
+| State management | Provider |
+| QR code tools | mobile_scanner, qr_flutter |
+| Location | geolocator |
+| Local storage | Hive, hive_flutter |
+| Charts and reports | fl_chart, pdf, printing, excel |
+| File handling and sharing | file_picker, path_provider, share_plus, http, image_picker |
+| Utilities | intl, flutter_svg |
+| Development tools | Flutter SDK, Android SDK, Android Studio, VS Code, Git, GitHub |
+
+## Run Locally
+
+Requirements: Flutter SDK, Android SDK, Android Studio, and a configured Firebase project.
+
+```powershell
+git clone https://github.com/msreaamparo-wq/atttendance.git
+cd atttendance
+flutter pub get
+flutter run
+```
+
+Configure the Firebase files and platform settings for your own environment before running the app.
 
